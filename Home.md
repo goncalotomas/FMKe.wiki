@@ -1,0 +1,10 @@
+Welcome to the FMKe wiki!
+
+This document indexes all available documentation for FMKe.
+
+Here is the list of relevant documentation:
+
+* [Specification document](https://github.com/goncalotomas/FMKe/blob/master/doc/FMK_DataModel.pdf) (old and possibly stale, but a good starting point)
+* [HTTP API Documentation](https://github.com/goncalotomas/FMKe/blob/master/fmke-http-api.md)
+* Driver implementation tutorial (soon)
+* FMKe API documentation (soon)
