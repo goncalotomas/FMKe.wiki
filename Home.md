@@ -8,7 +8,7 @@ Here is the list of relevant documentation:
 * [Specification document](https://github.com/goncalotomas/FMKe/blob/master/doc/FMK_DataModel.pdf) (old and possibly stale, but a good starting point)
 * [HTTP API Documentation](https://github.com/goncalotomas/FMKe/blob/master/fmke-http-api.md)
 * [Driver Implementation Guide (Simple Drivers)][gen_driver_impl]
-* Driver implementation tutorial (soon)
+* Driver Implementation Guide (Complete Drivers) (soon)
 * FMKe API documentation (soon)
 
 
