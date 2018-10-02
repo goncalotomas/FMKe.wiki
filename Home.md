@@ -9,6 +9,7 @@ Here is the list of relevant documentation:
 * [HTTP API Documentation](https://github.com/goncalotomas/FMKe/blob/master/fmke-http-api.md)
 * [Driver Implementation Guide (Simple Drivers)][gen_driver_impl]
 * Driver Implementation Guide (Complete Drivers) (soon)
+* Testing Recently Implemented Drivers (soon)
 * FMKe API documentation (soon)
 
 
