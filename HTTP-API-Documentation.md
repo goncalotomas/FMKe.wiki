@@ -1,6 +1,10 @@
+This document details the parameters and endpoints of the FMKe HTTP (REST) API.
+
+## Context
 FMKe has a total of 5 entities: `patient`, `facility`, `pharmacy`, `staff`, `prescription`.  
 When FMKe boots, it starts a local HTTP server that will bind to the port defined in the `HTTP_PORT` environment variable, defaulting to the one in the local `fmke.config` file or 9090 if the file is not present.
-This document details the parameters and endpoints of the FMKe HTTP (REST) API.
+
+Experimenting with the HTTP API is a good way to understand how load is generated over the application server, as the [fmke_client](https://github.com/goncalotomas/fmke_client) executes multiple requests in a loop over this HTTP interface. To get a feel for how the interface works, you can run `rebar3 shell` after configuring `fmke.config` to use ETS, Erlang's built-in key-value store. Then, you can use a tool like [Postman](https://www.getpostman.com/) in order to make requests that follow the specification in this document.
 
 **Important note:** The casing (upper/lower case) for each of the parameters here listed matters.
 
