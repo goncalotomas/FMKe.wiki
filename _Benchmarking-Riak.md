@@ -1,0 +1,1 @@
+[Database Preparation](https://github.com/goncalotomas/FMKe/wiki/Riak-Database-Preparation)
