@@ -8,6 +8,9 @@
 * Implementing Drivers
   * [Simple Drivers](https://github.com/goncalotomas/FMKe/wiki/Driver-Implementation-(Simple))
   * Complete Drivers (soon)
+* Testing
+  * Available Tests (soon)
+  * Testing Drivers (soon)
 * Documentation
-  * [REST API Documentation](https://github.com/goncalotomas/FMKe/wiki/HTTP-API-Documentation)
-  * [Old Application Specification Document](https://github.com/goncalotomas/FMKe/blob/master/doc/FMK_DataModel.pdf)
+  * [REST API](https://github.com/goncalotomas/FMKe/wiki/HTTP-API-Documentation)
+  * [Old Specification](https://github.com/goncalotomas/FMKe/blob/master/doc/FMK_DataModel.pdf)
