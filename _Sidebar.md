@@ -1,10 +1,13 @@
-* [Index](https://github.com/goncalotomas/FMKe/wiki)
-* [Quick Introduction](https://github.com/goncalotomas/FMKe/wiki/Quick-Introduction)
-* [Database Driver Implementation (Simple)](https://github.com/goncalotomas/FMKe/wiki/Driver-Implementation-(Simple))
-* [Benchmarking](https://github.com/goncalotomas/FMKe/wiki/Running-the-benchmark)
+* Benchmarking
+  * [General Instructions](https://github.com/goncalotomas/FMKe/wiki/Running-the-benchmark)
   * [AntidoteDB](https://github.com/goncalotomas/FMKe/wiki/AntidoteDB-Database-Preparation)
   * [Cassandra](https://github.com/goncalotomas/FMKe/wiki/Redis-Cluster-Database-Preparation)
   * [ETS - For local tests](https://github.com/goncalotomas/FMKe/wiki/ETS-Database-Preparation)
   * [Redis Cluster](https://github.com/goncalotomas/FMKe/wiki/Redis-Cluster-Database-Preparation)
   * [Riak](https://github.com/goncalotomas/FMKe/wiki/Riak-Database-Preparation)
-* [REST API Documentation](https://github.com/goncalotomas/FMKe/wiki/HTTP-API-Documentation)
+* Implementing Drivers
+  * [Simple Drivers](https://github.com/goncalotomas/FMKe/wiki/Driver-Implementation-(Simple))
+  * Complete Drivers (soon)
+* Documentation
+  * [REST API Documentation](https://github.com/goncalotomas/FMKe/wiki/HTTP-API-Documentation)
+  * [Old Application Specification Document](https://github.com/goncalotomas/FMKe/blob/master/doc/FMK_DataModel.pdf)
