@@ -1,16 +1,7 @@
-Welcome to the FMKe wiki!
+FMKe is a benchmark that comparatively measures the performance of several databases.
 
-This document indexes all available documentation for FMKe.
+The current version of FMKe is released as an application consisting of 2 different components: an application server that connects to a database (FMKe server) and a workload generation component that performs operations on the application server while measuring throughput and latency (Basho Bench).
 
-Here is the list of relevant documentation:
+FMKe currently supports AntidoteDB, Riak and Redis, and it can be easily extended to support other storage systems. This is done by [writing a database driver](https://github.com/goncalotomas/FMKe/wiki/implementing-a-database-driver) that exposes a common interface, while still leveraging on any features that you feel might benefit the performance of the database (e.g. indexes).
 
-* [Quick introduction](https://github.com/goncalotomas/FMKe/wiki/Quick-Introduction) (1 minute read)
-* [Specification document](https://github.com/goncalotomas/FMKe/blob/master/doc/FMK_DataModel.pdf) (old and possibly stale, but a good starting point)
-* [HTTP API Documentation](https://github.com/goncalotomas/FMKe/blob/master/fmke-http-api.md)
-* [Driver Implementation Guide (Simple Drivers)][gen_driver_impl]
-* Driver Implementation Guide (Complete Drivers) (soon)
-* Testing Recently Implemented Drivers (soon)
-* FMKe API documentation (soon)
-
-
-[gen_driver_impl]: https://github.com/goncalotomas/FMKe/wiki/Driver-Implementation-(Simple)
+This wiki will also document some of results we have obtained, as well as all the steps and optimizations performed on the servers running the database clusters. Use the navigation menu in the sidebar to search for content in the Wiki.
