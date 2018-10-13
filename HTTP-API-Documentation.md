@@ -1,5 +1,3 @@
-# FMKe HTTP API Documentation
-
 FMKe has a total of 5 entities: `patient`, `facility`, `pharmacy`, `staff`, `prescription`.  
 When FMKe boots, it starts a local HTTP server that will bind to the port defined in the `HTTP_PORT` environment variable, defaulting to the one in the local `fmke.config` file or 9090 if the file is not present.
 This document details the parameters and endpoints of the FMKe HTTP (REST) API.
