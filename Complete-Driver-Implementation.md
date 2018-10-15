@@ -1,0 +1,1 @@
+This page includes instructions for implementing complete FMKe drivers, which implement the complete application interface and work closely with database APIs. They can provide greater performance results than [simple drivers](https://github.com/goncalotomas/FMKe/wiki/Driver-Implementation-(Simple)).
