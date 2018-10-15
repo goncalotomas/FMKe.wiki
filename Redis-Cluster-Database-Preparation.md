@@ -1,0 +1,5 @@
+To configure FMKe for usage with Redis Cluster use `{target_database, redis}` and `{optimized_driver, true}` in your `fmke.config` file.
+
+FMKe does not need additional preparation for running benchmarks with Redis Cluster aside from the cluster deployment. Redis Labs has a [great tutorial](https://redis.io/topics/cluster-tutorial) that briefly explains how the cluster deployment distributes work among different Redis nodes, and walks you through configuring and deploying a Redis Cluster.
+
+Note that different configurations of the cluster (e.g. whether data durability is enabled) may significantly impact cluster performance. In order to get a relevant performance reading, use a configuration that closely resembles that which you may need to use. Use the metrics you obtain to compare with other supported data storage solutions under similar circumstances in order to effectively determine which storage solution is best for your particular needs.
