@@ -1,0 +1,5 @@
+FMKe also supports Cassandra and other databases that use the same protocol, such as [Rocksandra](https://instagram-engineering.com/open-sourcing-a-10x-reduction-in-apache-cassandra-tail-latency-d64f86b43589).
+
+FMKe does not try to micro manage its different entities throughout different keyspaces, and thus FMKe assumes that there should be a `fmke` keyspace available. You can configure the keyspace as you see fit. Experimenting with different keyspace configurations will most likely provide the best insight into how well Cassandra can perform in your testing environment scenario.
+
+Of course this assumes that you know how to set up a Cassandra cluster. There is plenty of documentation available, but we recommend the official [single datacenter](https://docs.datastax.com/en/cassandra/2.1/cassandra/initialize/initializeSingleDS.html) and [multiple datacenter](https://docs.datastax.com/en/cassandra/2.1/cassandra/initialize/initializeMultipleDS.html) documentation from Datastax. Once the cluster is deployed and properly configured with FMKe's keyspace, you can then spawn one or more application servers.
