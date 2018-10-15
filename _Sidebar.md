@@ -1,7 +1,7 @@
 * Benchmarking
   * [General Instructions](https://github.com/goncalotomas/FMKe/wiki/Running-the-benchmark)
   * [AntidoteDB](https://github.com/goncalotomas/FMKe/wiki/AntidoteDB-Database-Preparation)
-  * [Cassandra](https://github.com/goncalotomas/FMKe/wiki/Redis-Cluster-Database-Preparation)
+  * [Cassandra](https://github.com/goncalotomas/FMKe/wiki/Cassandra-Database-Preparation)
   * [ETS - For local tests](https://github.com/goncalotomas/FMKe/wiki/ETS-Database-Preparation)
   * [Redis Cluster](https://github.com/goncalotomas/FMKe/wiki/Redis-Cluster-Database-Preparation)
   * [Riak](https://github.com/goncalotomas/FMKe/wiki/Riak-Database-Preparation)
