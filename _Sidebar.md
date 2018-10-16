@@ -10,8 +10,8 @@
   * [Complete Drivers](https://github.com/goncalotomas/FMKe/wiki/Complete-Driver-Implementation)
 * Testing
   * [Requirements](https://github.com/goncalotomas/FMKe/wiki/Testing-Requirements)
-  * Available Tests (soon)
-  * Testing Drivers (soon)
+  * [Available Tests](https://github.com/goncalotomas/FMKe/wiki/Available-Tests)
+  * [Testing Drivers](https://github.com/goncalotomas/FMKe/wiki/Testing-Drivers)
 * Documentation
   * [REST API](https://github.com/goncalotomas/FMKe/wiki/HTTP-API-Documentation)
   * [Old Specification](https://github.com/goncalotomas/FMKe/blob/master/doc/FMK_DataModel.pdf)
