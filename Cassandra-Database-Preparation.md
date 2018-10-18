@@ -1,7 +1,15 @@
-FMKe also supports Cassandra and other databases that use the same protocol, such as [Rocksandra](https://instagram-engineering.com/open-sourcing-a-10x-reduction-in-apache-cassandra-tail-latency-d64f86b43589).
+FMKe also supports Cassandra and other databases that use the same protocol, such as [Rocksandra](https://instagram-engineering.com/open-sourcing-a-10x-reduction-in-apache-cassandra-tail-latency-d64f86b43589). Of course this assumes that you know how to set up a Cassandra cluster. There is plenty of documentation available, but we recommend the official [single datacenter](https://docs.datastax.com/en/cassandra/2.1/cassandra/initialize/initializeSingleDS.html) and [multiple datacenter](https://docs.datastax.com/en/cassandra/2.1/cassandra/initialize/initializeMultipleDS.html) documentation from Datastax. Once the cluster is deployed and properly configured with FMKe's keyspace, you can then spawn one or more application servers.
 
-FMKe does not try to micro manage its different entities throughout different keyspaces, and thus FMKe assumes that there should be a `fmke` keyspace available. You can configure the keyspace as you see fit. Experimenting with different keyspace configurations will most likely provide the best insight into how well Cassandra can perform in your testing environment scenario.
+FMKe does not try to micro manage its different entities throughout different keyspaces, and thus FMKe assumes that there should be a `fmke` keyspace available. You can configure the keyspace as you see fit. Experimenting with different keyspace configurations will most likely provide the best insight into how well Cassandra can perform in your testing environment scenario. Here is a common keyspace definition statement for the FMKe keyspace when testing out in a _single datacenter_:
 
-Of course this assumes that you know how to set up a Cassandra cluster. There is plenty of documentation available, but we recommend the official [single datacenter](https://docs.datastax.com/en/cassandra/2.1/cassandra/initialize/initializeSingleDS.html) and [multiple datacenter](https://docs.datastax.com/en/cassandra/2.1/cassandra/initialize/initializeMultipleDS.html) documentation from Datastax. Once the cluster is deployed and properly configured with FMKe's keyspace, you can then spawn one or more application servers.
+```sql
+CREATE KEYSPACE IF NOT EXISTS fmke
+WITH REPLICATION = {
+    'class': 'SimpleStrategy',
+    'replication_factor': 3
+};
+```
+
+For _multiple datacenter_ deployments, you need to specify the 'NetworkTopologyStrategy', providing replication factor values for each individual datacenters. Use the [official documentation page](https://docs.datastax.com/en/cql/3.3/cql/cql_reference/cqlCreateKeyspace.html) in order to properly set up a keyspace for multiple datacenters.
 
 Note that different configurations of the cluster (e.g. read/write quorum size) may significantly impact cluster performance. In order to get a relevant performance reading, use a configuration that closely resembles that which you may need to use. Use the metrics you obtain to compare with other supported data storage solutions under similar circumstances in order to effectively determine which storage solution is best for your particular needs.
