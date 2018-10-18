@@ -15,6 +15,46 @@ WITH REPLICATION = {
 For _multiple datacenter_ deployments, you need to specify the `'NetworkTopologyStrategy'`, providing replication factor values for each individual datacenters. Use the [official documentation page](https://docs.datastax.com/en/cql/3.3/cql/cql_reference/cqlCreateKeyspace.html) in order to properly set up a keyspace for multiple datacenters.
 
 ## Tables
+In Cassandra tables have to be created with a reference to the keyspace they will be associated with. Here is an example of how you could create FMKe tables:
+
+```sql
+CREATE TABLE IF NOT EXISTS fmke.patients (
+    ID int PRIMARY KEY,
+    Name text,
+    Address text,
+);
+
+CREATE TABLE IF NOT EXISTS fmke.pharmacies (
+    ID int PRIMARY KEY,
+    Name text,
+    Address text,
+);
+
+CREATE TABLE IF NOT EXISTS fmke.medical_staff (
+    ID int PRIMARY KEY,
+    Name text,
+    Address text,
+    Speciality text,
+);
+
+CREATE TABLE IF NOT EXISTS fmke.treatment_facilities (
+    ID int PRIMARY KEY,
+    Name text,
+    Address text,
+    Type text,
+);
+
+CREATE TABLE IF NOT EXISTS fmke.prescriptions (
+    ID int,
+    PatID int NOT NULL REFERENCES patients(ID) ON DELETE CASCADE,
+    DocID int NOT NULL REFERENCES medical_staff(ID) ON DELETE CASCADE,
+    PharmID int NOT NULL REFERENCES pharmacies(ID) ON DELETE CASCADE,
+    Drugs text[] NOT NULL,
+    DatePrescribed datetime NOT NULL,
+    DateProcessed datetime,
+    PRIMARY KEY (ID)
+);
+```
 
 ## Final notes
 
