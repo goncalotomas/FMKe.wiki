@@ -46,13 +46,24 @@ CREATE TABLE IF NOT EXISTS fmke.treatment_facilities (
 
 CREATE TABLE IF NOT EXISTS fmke.prescriptions (
     ID int,
-    PatID int NOT NULL REFERENCES patients(ID) ON DELETE CASCADE,
-    DocID int NOT NULL REFERENCES medical_staff(ID) ON DELETE CASCADE,
-    PharmID int NOT NULL REFERENCES pharmacies(ID) ON DELETE CASCADE,
-    Drugs text[] NOT NULL,
-    DatePrescribed datetime NOT NULL,
-    DateProcessed datetime,
+    PatID int,
+    DocID int,
+    PharmID int,
+    DatePrescribed timestamp,
+    DateProcessed timestamp,
     PRIMARY KEY (ID)
+);
+
+CREATE TABLE IF NOT EXISTS fmke.drugs (
+    ID int,
+    Name text,
+    PRIMARY KEY (ID)
+);
+
+CREATE TABLE IF NOT EXISTS fmke.prescription_drugs (
+    PrescriptionID int,
+    DrugID int,
+    PRIMARY KEY (PrescriptionID, DrugID)
 );
 ```
 
