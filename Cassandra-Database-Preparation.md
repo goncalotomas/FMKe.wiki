@@ -67,6 +67,29 @@ CREATE TABLE IF NOT EXISTS fmke.prescription_drugs (
 );
 ```
 
+## Executing Commands in Docker
+Let us assume that we were using Docker to spawn a single instance of Cassandra:
+
+```bash
+docker run -d --name cassandra -p "9042:9042" rinscy/cassandra
+```
+
+In order to be able to add the keyspace and create the required tables, execute the following command:
+```bash
+docker exec -it cassandra /bin/bash
+```
+
+This will give you a root shell where you will be able to access the `cqlsh` utility, where you can then paste in the above statements:
+
+```bash
+root@84dedb6f4117:/# cqlsh
+Connected to Test Cluster at 127.0.0.1:9042.
+[cqlsh 5.0.1 | Cassandra 3.11.0 | CQL spec 3.4.4 | Native protocol v4]
+Use HELP for help.
+cqlsh>
+```
+Once you see the `cqlsh>` prompt it means that you can now use the commands to define the keyspace and tables.
+
 ## Final notes
 
 Note that different configurations of the cluster (e.g. read/write quorum size) may significantly impact cluster performance. In order to get a relevant performance reading, use a configuration that closely resembles that which you may need to use. Use the metrics you obtain to compare with other supported data storage solutions under similar circumstances in order to effectively determine which storage solution is best for your particular needs.
