@@ -54,6 +54,24 @@ CREATE TABLE IF NOT EXISTS fmke.prescriptions (
     PRIMARY KEY (ID)
 );
 
+CREATE TABLE IF NOT EXISTS fmke.patient_prescriptions (
+    PatientID int,
+    PrescriptionID int,
+    PRIMARY KEY (PatientID, PrescriptionID)
+);
+
+CREATE TABLE IF NOT EXISTS fmke.pharmacy_prescriptions (
+    PharmacyID int,
+    PrescriptionID int,
+    PRIMARY KEY (PharmacyID, PrescriptionID)
+);
+
+CREATE TABLE IF NOT EXISTS fmke.staff_prescriptions (
+    StaffID int,
+    PrescriptionID int,
+    PRIMARY KEY (StaffID, PrescriptionID)
+);
+
 CREATE TABLE IF NOT EXISTS fmke.drugs (
     ID int,
     Name text,
