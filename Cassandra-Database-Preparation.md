@@ -8,7 +8,7 @@ FMKe does not try to micro manage its different entities throughout different ke
 CREATE KEYSPACE IF NOT EXISTS fmke
 WITH REPLICATION = {
     'class': 'SimpleStrategy',
-    'replication_factor': 3
+    'replication_factor': 1
 };
 ```
 
