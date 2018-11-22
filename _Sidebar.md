@@ -4,6 +4,7 @@
   * [Cassandra](https://github.com/goncalotomas/FMKe/wiki/Cassandra-Database-Preparation)
   * [ETS - For local tests](https://github.com/goncalotomas/FMKe/wiki/ETS-Database-Preparation)
   * [Redis Cluster](https://github.com/goncalotomas/FMKe/wiki/Redis-Cluster-Database-Preparation)
+  * [Redis Enterprise CRDB](https://github.com/goncalotomas/FMKe/wiki/Redis-Enterprise-CRDB)
   * [Riak](https://github.com/goncalotomas/FMKe/wiki/Riak-Database-Preparation)
 * Implementing Drivers
   * [Simple Drivers](https://github.com/goncalotomas/FMKe/wiki/Driver-Implementation-(Simple))
