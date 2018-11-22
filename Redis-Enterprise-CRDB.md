@@ -1,0 +1,5 @@
+To configure FMKe for usage with Redis Enterprise CRDB use `{target_database, redis_crdb}` in your `fmke.config` file.
+
+Like the setup for Redis Cluster, FMKe does not need additional preparation for running benchmarks with Redis Cluster aside from the cluster deployment. Follow the [official documentation](https://docs.redislabs.com/latest/rs/getting-started/creating-database/crdbs) for setting up a Redis Geo-Distributed database.
+
+Note that different configurations of the cluster (e.g. whether data durability is enabled) may significantly impact cluster performance. In order to get a relevant performance reading, use a configuration that closely resembles that which you may need to use. Use the metrics you obtain to compare with other supported data storage solutions under similar circumstances in order to effectively determine which storage solution is best for your particular needs.
