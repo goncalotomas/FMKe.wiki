@@ -1,4 +1,4 @@
-To configure FMKe for usage with Redis Cluster use `{target_database, redis_cluster}` in your `fmke.config` file.
+FMKe configuration: `{target_database, redis_cluster}.`
 
 FMKe does not need additional preparation for running benchmarks with Redis Cluster aside from the cluster deployment. Redis Labs has a [great tutorial](https://redis.io/topics/cluster-tutorial) that briefly explains how the cluster deployment distributes work among different Redis nodes, and walks you through configuring and deploying a Redis Cluster.
 
