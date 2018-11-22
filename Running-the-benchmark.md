@@ -10,7 +10,7 @@ Software you will need:
 
 To compare the results of multiple databases you can follow these steps:
 1. Deploy your database instances using a specific configuration (e.g. geo-distributed, single cluster, etc)
-1. [FMKe application server]: configure `config/fmke.config` too look something like [this](https://gist.github.com/goncalotomas/2460a6f44d43b1918662bf9dd8f5a015), changing the port numbers according to your deployment
+1. [FMKe application server]: configure `config/fmke.config` too look something like [this](https://gist.github.com/goncalotomas/2460a6f44d43b1918662bf9dd8f5a015), changing the port numbers or the IP addresses according to your deployment
 1. [FMKe application server]: Run `rebar3 shell --name fmke@127.0.0.1` on a terminal, this will run the FMKe application server
 1. Compile [fmke_populator](https://github.com/goncalotomas/fmke_populator), it will serve to populate the database through the FMKe server before the benchmark.
 1. [fmke_populator]: Run `./_build/default/bin/fmke_populator fmke@127.0.0.1`. It might take a few minutes but it will populate your Redis cluster through the already running FMKe application server.
