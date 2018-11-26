@@ -1,4 +1,4 @@
-FMKe configuration: `{target_database, cassandra}.`
+FMKe configuration: `{target_database, cassandra}.`. 
 Dependencies: [erlcass](hex.pm/packages/erlcass)
 
 Be sure to follow the instructions [here](https://github.com/silviucpp/erlcass/wiki/Getting-started) in order to verify that you have installed all development tools required to build the Cassandra C++ Driver.
