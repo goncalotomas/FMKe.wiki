@@ -1,4 +1,7 @@
 FMKe configuration: `{target_database, cassandra}.`
+Dependencies: [erlcass](hex.pm/packages/erlcass)
+
+Be sure to follow the instructions [here](https://github.com/silviucpp/erlcass/wiki/Getting-started) in order to verify that you have installed all development tools required to build the Cassandra C++ Driver.
 
 FMKe also supports Cassandra and other databases that use the same protocol, such as [Rocksandra](https://instagram-engineering.com/open-sourcing-a-10x-reduction-in-apache-cassandra-tail-latency-d64f86b43589). Of course this assumes that you know how to set up a Cassandra cluster. There is plenty of documentation available, but we recommend the official [single datacenter](https://docs.datastax.com/en/cassandra/2.1/cassandra/initialize/initializeSingleDS.html) and [multiple datacenter](https://docs.datastax.com/en/cassandra/2.1/cassandra/initialize/initializeMultipleDS.html) documentation from Datastax. Once the cluster is deployed and properly configured with FMKe's keyspace, you can then spawn one or more application servers.
 
