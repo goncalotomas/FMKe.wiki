@@ -80,7 +80,7 @@ CREATE TABLE IF NOT EXISTS fmke.staff_prescriptions (
 CREATE TABLE IF NOT EXISTS fmke.prescription_drugs (
     PrescriptionID int,
     Drug text,
-    PRIMARY KEY (PrescriptionID, DrugID)
+    PRIMARY KEY (PrescriptionID, Drug)
 );
 ```
 
