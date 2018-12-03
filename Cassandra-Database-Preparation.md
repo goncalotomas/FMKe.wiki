@@ -77,15 +77,9 @@ CREATE TABLE IF NOT EXISTS fmke.staff_prescriptions (
     PRIMARY KEY (StaffID, PrescriptionID)
 );
 
-CREATE TABLE IF NOT EXISTS fmke.drugs (
-    ID int,
-    Name text,
-    PRIMARY KEY (ID)
-);
-
 CREATE TABLE IF NOT EXISTS fmke.prescription_drugs (
     PrescriptionID int,
-    DrugID int,
+    Drug text,
     PRIMARY KEY (PrescriptionID, DrugID)
 );
 ```
